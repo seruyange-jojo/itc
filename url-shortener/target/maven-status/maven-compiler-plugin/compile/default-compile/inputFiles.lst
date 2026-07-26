@@ -1,0 +1,8 @@
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/UrlShortenerApplication.java
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/controller/ShortenRequest.java
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/controller/UrlShortenerController.java
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/exception/ApiExceptionHandler.java
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/exception/ShortUrlNotFoundException.java
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/model/UrlMapping.java
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/repository/UrlMappingRepository.java
+/home/jojo/Desktop/Code/itc/url-shortener/src/main/java/com/servspace/urlshortener/service/UrlShortenerService.java
